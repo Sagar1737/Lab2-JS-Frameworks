@@ -1,0 +1,13 @@
+{
+  "type": "module",
+  "name": "lab2-js-frameworks",
+  "version": "1.0.0",
+  "description": "Assignment #2 - Node.js & Modules",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Your Name",
+  "license": "ISC"
+}
